@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Broken_space_mall.unity
+    guid: 0e69eedb335739d47b3d45c01aae073b
+  - enabled: 1
+    path: Assets/Scenes/backrooms.unity
+    guid: 20a3fd55f16977a4ebc6f4bf91fd444c
+  - enabled: 1
+    path: Assets/Scenes/jumpscare.unity
+    guid: cd46fefe62c9a9c43841e1fe49d7f80b
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_UseUCBPForAssetBundles: 0
